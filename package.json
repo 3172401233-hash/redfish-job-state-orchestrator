@@ -1,0 +1,20 @@
+{
+  "name": "redfish-job-state-orchestrator",
+  "version": "1.0.0",
+  "description": "Durable Redfish job orchestration with idempotent submission, single-executor recovery, monotonic state, and BMC API quota control.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "bench": "node bench/latency-bench.mjs",
+    "demo": "node examples/recovery-demo.mjs"
+  },
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "private": true,
+  "license": "UNLICENSED"
+}
